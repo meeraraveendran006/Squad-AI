@@ -1,0 +1,17 @@
+# Dependencies & virtual environments
+node_modules/
+ai-service/venv/
+ai-service/__pycache__/
+*.pyc
+client/.expo/
+client/dist/
+client/build/
+
+# Environment variables & secrets
+.env
+.env.*
+!.env.example
+
+# OS & editor files
+.DS_Store
+Thumbs.db
